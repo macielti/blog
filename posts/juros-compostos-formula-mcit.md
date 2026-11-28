@@ -51,7 +51,7 @@ Nas próximas seções do artigo, faremos simulações sobre como a manipulaçã
 
 O gráfico abaixo simula o cenário de R$ 100 mil investidos sob a taxa de rendimento anual de 8% durante 45 anos, sem aportes mensais. 
 
-![Gráfico de crescimento ao longo de 45 anos](Pasted%20image%2020261126205639.png)
+![Gráfico de crescimento ao longo de 45 anos](compound-interest-growth-45-years.png)
 
 Podemos observar que não há um limite de crescimento quando alteramos a variável tempo. Quanto mais tempo esperar, maior é o rendimento e maior é o ritmo de crescimento nos anos finais.
 
@@ -59,7 +59,7 @@ Podemos observar que não há um limite de crescimento quando alteramos a variá
 
 O gráfico abaixo simula dois cenários. No primeiro, temos o investidor aportando R$ 1.000 mensalmente sob uma taxa de rendimento anual de 8%. No segundo cenário o investidor começou investindo aportando R$ 1.000 mensalmente durante os primeiros 20 anos, mas nos últimos 10 decidiu aumentar os aportes mensais para R$ 2.000.
 
-![Gráfico comparativo de dois cenários de aportes](Pasted%20image%2020261128171205.png)
+![Gráfico comparativo de dois cenários de aportes](contribution-scenarios-comparison.png)
 
 Para o Cenário 2, no final do prazo de 30 anos, os R$ 1.000 mensais aplicados durante os primeiros 20 anos geraram R$ 240.000 em depósito do próprio bolso. O crescimento resultante da ação dos juros compostos sobre os primeiros 20 anos de aportes, no final do prazo, equivale a aproximadamente 5 vezes o valor depositado, sendo responsável por R$ 1.228.426 dos R$ 1.588.675 totais.
 

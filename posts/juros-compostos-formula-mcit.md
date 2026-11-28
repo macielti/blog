@@ -67,7 +67,7 @@ Já os aportes mensais de R$ 2.000 nos últimos 10 anos geraram um total deposit
 
 ### Conclusão
 
-> Observando o resultado das simulações, podemos concluir que os primeiros anos de aportes têm o maior peso sobre o crescimento do patrimônio no longo prazo, enquanto qualquer esforço adicional aplicado com a intenção de chegar ao número mágico o quanto antes é ineficiente.
+> Observando o resultado das simulações, podemos concluir que os primeiros anos de aportes têm o maior peso sobre o crescimento do patrimônio no longo prazo, enquanto qualquer esforço adicional aplicado com a intenção de chegar ao número mágico o quanto antes é ineficiente, e tanto mais ineficiente quanto mais próximo dos anos finais.
 
 ### Fontes
 

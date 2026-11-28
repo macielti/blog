@@ -1,6 +1,6 @@
 Title: M = C * (1 + i)ˆt
 Date: 2026-11-28
-Tags: Investimentos,Finanças Pessoais,Juros Compostos
+Tags: Investimentos,Juros Compostos
 
 Existe um limite sobre a relação positiva entre o volume do seu aporte mensal e o peso do efeito dos juros compostos sobre o capital investido. Não é verdade que quanto mais dinheiro você investe, mais o patrimônio cresce durante a fase de acumulação até chegar no momento de usufruir.
 

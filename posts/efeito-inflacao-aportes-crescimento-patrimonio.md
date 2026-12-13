@@ -15,7 +15,7 @@ Mas, apesar de o produto da simulação estar correto e ancorado na realidade co
 
 O principal desafio é estimar como a inflação pode se comportar dentro da janela de 30 anos. O nível de dificuldade aumenta quando consideramos cenários externos inesperados e fora do nosso controle, como foi o caso da pandemia de COVID-19, que fez a inflação anual saltar de 4,52% em 2020 para 10,06% em 2021.
 
-![Histórico de inflação anual no Brasil](assets/Pasted%20image%2020261205115457.png)
+![Histórico de inflação anual no Brasil](assets/inflacao-historica-brasil.png)
 
 > A história não se repete, mas rima por vezes.
 > Mark Twain
@@ -24,7 +24,7 @@ Vamos utilizar os dados históricos da inflação anual para projetar possíveis
 
 Deixaremos de fora o *outlier* do ano de 1995, que foi de 22,41%, em meio à implementação do Plano Real. Em um cenário de recuperação de um período de hiperinflação, a suplementação dos aportes mensais é o menor dos nossos problemas. A partir dos valores restantes, trabalharemos com três cenários compostos por três respectivas faixas de variação da inflação: o primeiro consistindo na média dos valores acima da mediana, o segundo contemplando a média dos valores abaixo da mediana e o terceiro contemplando o valor da média total.
 
-![Cenários de inflação para os próximos 30 anos](assets/Pasted%20image%2020261213174058.png)
+![Cenários de inflação para os próximos 30 anos](assets/cenarios-inflacao-30-anos.png)
 
 Considerando o cenário mais pessimista com a inflação anual na casa dos quase 8%, no ano 30 precisaríamos aportar quase R$ 10.000,00 para que o valor representasse o mesmo poder de compra dos R$ 1.000,00 do primeiro ano. Já usando como base um cenário mais próximo do que temos hoje (acumulado de 4,82% nos últimos 12 meses segundo o IBGE), seria necessário suplementar o aporte mensal até atingir o valor de R$ 3.591,48.
 

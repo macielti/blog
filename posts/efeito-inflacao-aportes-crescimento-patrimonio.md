@@ -2,7 +2,7 @@ Title: Efeito da inflação sobre aportes mensais na fase de crescimento do patr
 Date: 2026-12-13
 Tags: Investimentos,Inflação,Crescimento de Patrimônio
 
-> *Warning*: o uso de inteligência artificial generativa se limitou à geração de código para as simulações e indicação de correções pontuais para que o texto siga as normas do português brasileiro.
+> **Warning**: o uso de inteligência artificial generativa se limitou à geração de código para as simulações e indicação de correções pontuais para que o texto siga as normas do português brasileiro.
 
 No *post* anterior (https://brunolab.dev.br/juros-compostos-formula-mcit) falei sobre o impacto dos juros compostos no processo de investimento para o longo prazo na fase de crescimento do patrimônio até o momento de consumo dos recursos gerados.
 

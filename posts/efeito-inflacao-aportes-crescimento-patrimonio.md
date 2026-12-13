@@ -6,7 +6,7 @@ Tags: Investimentos,Inflação,Crescimento de Patrimônio
   <strong>Aviso:</strong> O uso de inteligência artificial generativa se limitou à geração de código para as simulações e indicação de correções pontuais para que o texto siga as normas do português brasileiro.
 </p>
 
-No *post* anterior (https://brunolab.dev.br/juros-compostos-formula-mcit) falei sobre o impacto dos juros compostos no processo de investimento para o longo prazo na fase de crescimento do patrimônio até o momento de consumo dos recursos gerados.
+No *post* anterior [M = C * (1 + i)ˆt](https://brunolab.dev.br/juros-compostos-formula-mcit) falei sobre o impacto dos juros compostos no processo de investimento para o longo prazo na fase de crescimento do patrimônio até o momento de consumo dos recursos gerados.
 
 O *post* anterior contém projeções considerando cenários e valores específicos. Um dos exemplos simula o resultado de se investir R$ 1.000,00 todos os meses durante 30 anos começando do absoluto zero e aplicando 8% de taxa de rendimento médio anual (sob efeito dos juros compostos).
 
@@ -37,4 +37,4 @@ No cenário mais otimista, o valor do aporte mensal precisa ser triplicado. O im
 - INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). **Índice Nacional de Preços ao Consumidor Amplo – IPCA**: séries históricas. Rio de Janeiro: IBGE, [2026]. Disponível em: [https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html?t=series-historicas](https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html?t=series-historicas). Acesso em: 5 dez. 2026.
 - BANCO CENTRAL DO BRASIL (BCB). **Plano Real**. Brasília: BCB, [2026]. Disponível em: [https://www.bcb.gov.br/controleinflacao/planoreal](https://www.bcb.gov.br/controleinflacao/planoreal). Acesso em: 5 dez. 2026.
 - MACIEL, Bruno do Nascimento. **Juros compostos**: simulações. [S. l.]: Google Colab, 2026. 1 notebook Jupyter. Disponível em: [https://colab.research.google.com/drive/1fMxFiT7ai9RtoykpsAXYrFkJ8XKnU2dM](https://colab.research.google.com/drive/1fMxFiT7ai9RtoykpsAXYrFkJ8XKnU2dM). Acesso em: 13 dez. 2026.
-- MACIEL, Bruno do Nascimento. M = C * (1 + i)^t. **Bruno Nascimento's blog**, [S. l.], 28 nov. 2026. Disponível em: [https://brunolab.dev.br/juros-compostos-formula-mcit](https://brunolab.dev.br/juros-compostos-formula-mcit). Acesso em: 13 dez. 2026.
+- MACIEL, Bruno do Nascimento. **M = C * (1 + i)^t**. **Bruno Nascimento's blog**, [S. l.], 28 nov. 2026. Disponível em: [https://brunolab.dev.br/juros-compostos-formula-mcit](https://brunolab.dev.br/juros-compostos-formula-mcit). Acesso em: 13 dez. 2026.
